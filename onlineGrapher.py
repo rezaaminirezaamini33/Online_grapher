@@ -3,6 +3,7 @@ import pandas as pd
 from matplotlib import pyplot as plt
 
 st.title("CSV Analyzer")
+st.write("developed by Reza Amini")
 con1 = st.container()
 upload = con1.file_uploader(label="Upload CSV file")
 s1 = st.session_state
